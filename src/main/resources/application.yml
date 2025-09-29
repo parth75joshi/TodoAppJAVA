@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: todo-app
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/todoDB
+    username: postgres
+    password: Tatva@123
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
